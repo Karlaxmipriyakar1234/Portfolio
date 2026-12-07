@@ -10,6 +10,7 @@
   },
   "dependencies": {
     "gsap": "^3.12.7",
+    "laxmipriya-portfolio-fullstack": "file:..",
     "lenis": "^1.2.3",
     "lucide-react": "^0.479.0",
     "react": "^19.0.0",
